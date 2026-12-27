@@ -17,6 +17,8 @@ Periodic Table packs the complete periodic table into one ~282 KiB `index.html`:
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
 [![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
+**▶ [Open online](https://polaris-void.github.io/Periodic-Table/)** · [Features](#features) · [Run it](#run-it) · [Usage](#usage)
+
 </div>
 
 ---
@@ -27,15 +29,17 @@ Mendeleev left gaps in his table for elements nobody had seen yet — and was ri
 
 Most interactive tables are tenants of somebody else's infrastructure: a CDN for the framework, a font service, an analytics script, a server that may not exist in five years. Periodic Table takes the opposite bet — everything it will ever need was decided the moment you downloaded it.
 
-| | A typical web table | Periodic Table |
-| :--- | :--- | :--- |
-| Internet | needed on every visit | never — data and fonts are inside the file |
-| Installation | account, store, or a build pipeline | double-click one file |
-| The atom | a static picture, if anything | a live Bohr model for all 118 elements |
-| Temperature | a fixed "state at room temperature" column | drag 0–6000 K and watch phases change |
-| Persian | absent, or a machine-translated afterthought | native RTL, Persian names, digits and search |
-| Privacy | analytics by default | network requests are blocked by the file's own CSP |
-| Lifespan | dies with its server | runs as long as browsers do |
+<table width="100%">
+<thead><tr><th align="left"></th><th align="left">A typical web table</th><th align="left">Periodic Table</th></tr></thead><tbody>
+<tr><td align="left">Internet</td><td align="left">needed on every visit</td><td align="left">never — data and fonts are inside the file</td></tr>
+<tr><td align="left">Installation</td><td align="left">account, store, or a build pipeline</td><td align="left">double-click one file</td></tr>
+<tr><td align="left">The atom</td><td align="left">a static picture, if anything</td><td align="left">a live Bohr model for all 118 elements</td></tr>
+<tr><td align="left">Temperature</td><td align="left">a fixed &quot;state at room temperature&quot; column</td><td align="left">drag 0–6000 K and watch phases change</td></tr>
+<tr><td align="left">Persian</td><td align="left">absent, or a machine-translated afterthought</td><td align="left">native RTL, Persian names, digits and search</td></tr>
+<tr><td align="left">Privacy</td><td align="left">analytics by default</td><td align="left">network requests are blocked by the file&#x27;s own CSP</td></tr>
+<tr><td align="left">Lifespan</td><td align="left">dies with its server</td><td align="left">runs as long as browsers do</td></tr>
+</tbody></table>
+
 
 Put `index.html` on a flash drive, e-mail it to yourself, bury it in an archive for a decade — open it, and it works.
 
@@ -69,14 +73,16 @@ Put `index.html` on a flash drive, e-mail it to yourself, bury it in an archive 
 
 Colour is information here: a tile's border, glow and hover effect all speak its category, while the symbol's colour speaks its phase at the chosen temperature.
 
-| Category | Elements | | Category | Elements |
-| :--- | ---: | :--- | :--- | ---: |
-| Alkali metal | 6 | | Halogen | 5 |
-| Alkaline earth metal | 6 | | Noble gas | 6 |
-| Transition metal | 38 | | Lanthanide | 15 |
-| Post-transition metal | 8 | | Actinide | 15 |
-| Metalloid | 6 | | Unknown properties | 6 |
-| Nonmetal | 7 | | **Total** | **118** |
+<table width="100%">
+<thead><tr><th align="left">Category</th><th align="left">Elements</th><th align="left"></th><th align="left">Category</th><th align="left">Elements</th></tr></thead><tbody>
+<tr><td align="left">Alkali metal</td><td align="left">6</td><td align="left"></td><td align="left">Halogen</td><td align="left">5</td></tr>
+<tr><td align="left">Alkaline earth metal</td><td align="left">6</td><td align="left"></td><td align="left">Noble gas</td><td align="left">6</td></tr>
+<tr><td align="left">Transition metal</td><td align="left">38</td><td align="left"></td><td align="left">Lanthanide</td><td align="left">15</td></tr>
+<tr><td align="left">Post-transition metal</td><td align="left">8</td><td align="left"></td><td align="left">Actinide</td><td align="left">15</td></tr>
+<tr><td align="left">Metalloid</td><td align="left">6</td><td align="left"></td><td align="left">Unknown properties</td><td align="left">6</td></tr>
+<tr><td align="left">Nonmetal</td><td align="left">7</td><td align="left"></td><td align="left"><strong>Total</strong></td><td align="left"><strong>118</strong></td></tr>
+</tbody></table>
+
 
 Lanthanum, actinium, lutetium and lawrencium carry group 3; the other f-series elements honestly show "— (f-series)" instead of a group number the standards don't give them. Lutetium and lawrencium are d-block; the rest of the two lower rows are f-block.
 
@@ -112,31 +118,35 @@ Take `index.html` straight from this repository (the *Code* button → *Download
 
 **Interactions**
 
-| Input | Action |
-| :--- | :--- |
-| Hover / focus a tile | Category effect + info card in the centre (only while you stay on the tile) |
-| Click / tap a tile | Full details and the Bohr atom |
-| Hover a category chip | Temporary preview of that category |
-| Click a chip, or a 57–71 / 89–103 series button | Pin that category filter (click again to release) |
-| Phase chips | Filter by solid / liquid / gas / unknown / synthetic at the current temperature |
-| Temperature slider | Recolour every symbol by phase; *Room* returns to 298 K |
-| Click the nucleus or a shell in the dialog | Inspect that shell |
-| Prev / Next in the dialog | Walk the table element by element |
-| Click outside a dialog | Close it |
+<table width="100%">
+<thead><tr><th align="left">Input</th><th align="left">Action</th></tr></thead><tbody>
+<tr><td align="left">Hover / focus a tile</td><td align="left">Category effect + info card in the centre (only while you stay on the tile)</td></tr>
+<tr><td align="left">Click / tap a tile</td><td align="left">Full details and the Bohr atom</td></tr>
+<tr><td align="left">Hover a category chip</td><td align="left">Temporary preview of that category</td></tr>
+<tr><td align="left">Click a chip, or a 57–71 / 89–103 series button</td><td align="left">Pin that category filter (click again to release)</td></tr>
+<tr><td align="left">Phase chips</td><td align="left">Filter by solid / liquid / gas / unknown / synthetic at the current temperature</td></tr>
+<tr><td align="left">Temperature slider</td><td align="left">Recolour every symbol by phase; *Room* returns to 298 K</td></tr>
+<tr><td align="left">Click the nucleus or a shell in the dialog</td><td align="left">Inspect that shell</td></tr>
+<tr><td align="left">Prev / Next in the dialog</td><td align="left">Walk the table element by element</td></tr>
+<tr><td align="left">Click outside a dialog</td><td align="left">Close it</td></tr>
+</tbody></table>
+
 
 **Keyboard**
 
-| Key | Action |
-| :--- | :--- |
-| `/` | Jump to search |
-| `Enter` | Open the best search match |
-| `↑` / `↓` | Browse search suggestions |
-| `T` | Toggle theme (dark ↔ light) |
-| `L` | Switch language (en ↔ fa) |
-| `H` or `?` | Help & shortcuts |
-| `S` | Settings |
-| `←` / `→` | Previous / next element in the dialog (direction-aware in RTL) |
-| `Esc` | Close dialogs; otherwise clear search, then the pinned category, then the phase filter |
+<table width="100%">
+<thead><tr><th align="left">Key</th><th align="left">Action</th></tr></thead><tbody>
+<tr><td align="left"><code>/</code></td><td align="left">Jump to search</td></tr>
+<tr><td align="left"><code>Enter</code></td><td align="left">Open the best search match</td></tr>
+<tr><td align="left"><code>↑</code> / <code>↓</code></td><td align="left">Browse search suggestions</td></tr>
+<tr><td align="left"><code>T</code></td><td align="left">Toggle theme (dark ↔ light)</td></tr>
+<tr><td align="left"><code>L</code></td><td align="left">Switch language (en ↔ fa)</td></tr>
+<tr><td align="left"><code>H</code> or <code>?</code></td><td align="left">Help &amp; shortcuts</td></tr>
+<tr><td align="left"><code>S</code></td><td align="left">Settings</td></tr>
+<tr><td align="left"><code>←</code> / <code>→</code></td><td align="left">Previous / next element in the dialog (direction-aware in RTL)</td></tr>
+<tr><td align="left"><code>Esc</code></td><td align="left">Close dialogs; otherwise clear search, then the pinned category, then the phase filter</td></tr>
+</tbody></table>
+
 
 **Deep links** — share exactly what you see: `index.html#lang=en&el=26` opens iron in English, `index.html#lang=fa&el=79` opens gold (طلا) in Persian. The hash updates as you browse, without adding history entries.
 
@@ -202,11 +212,13 @@ Periodic Table makes **no network requests** — and cannot: a strict Content-Se
 
 Three keys live in `localStorage`, all on your device, all clearable at any time:
 
-| Key | What lives there |
-| :--- | :--- |
-| `ptable.theme` | your theme choice — `dark` or `light` |
-| `ptable.lang.v2` | your language choice — `en` or `fa` |
-| `ptable.cfg` | settings — names, masses, category effects, background motion (on/off) |
+<table width="100%">
+<thead><tr><th align="left">Key</th><th align="left">What lives there</th></tr></thead><tbody>
+<tr><td align="left"><code>ptable.theme</code></td><td align="left">your theme choice — <code>dark</code> or <code>light</code></td></tr>
+<tr><td align="left"><code>ptable.lang.v2</code></td><td align="left">your language choice — <code>en</code> or <code>fa</code></td></tr>
+<tr><td align="left"><code>ptable.cfg</code></td><td align="left">settings — names, masses, category effects, background motion (on/off)</td></tr>
+</tbody></table>
+
 
 *(The badges at the top of this README are images served by shields.io when you read it on GitHub; the app itself loads nothing.)*
 
