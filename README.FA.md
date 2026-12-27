@@ -12,13 +12,14 @@
 
 «جدول تناوبی» جدول کامل عناصر را در یک `index.html` حدوداً ۲۸۲ کیلوبایتی جا می‌دهد: هر عنصر با داده‌هایش در هر دو زبان، مدل اتمی بورِ متحرکی که هسته و لایه‌هایش قابل بازرسی‌اند، اسلایدر دمای ۰ تا ۶۰۰۰ کلوین که رنگ نماد هر عنصر را بر پایهٔ حالت ماده‌اش عوض می‌کند، فیلتر دسته‌ها و حالت‌ها، جست‌وجوی دوزبانهٔ بخشنده و رابط کاملاً آینه‌ای فارسی ⇄ English. نه مرحلهٔ بیلدی هست، نه وابستگی‌ای، نه حسابی، نه داده‌برداری‌ای — فونت‌ها و داده‌ها داخل خود فایل سفر می‌کنند، پس با یک دابل‌کلیک تا همیشه اجرا می‌شود: روی دسکتاپ، روی گوشی، از روی فلش، در حالت پرواز.
 
-[![نسخه](https://img.shields.io/badge/version-v2.1-2ea44f)](#how-fa)
-[![آفلاین](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy-fa)
-[![تک‌فایل](https://img.shields.io/badge/one%20file-%E2%89%88282%20KiB-0969da)](#run-fa)
-[![عنصرها](https://img.shields.io/badge/elements-118-8957e5)](#features-fa)
-[![وابستگی](https://img.shields.io/badge/dependencies-0-2ea44f)](#how-fa)
-[![دوزبانه](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features-fa)
-[![مجوز](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
+**نسخهٔ ۲٫۱ · ۱۱۸ عنصر · ≈۲۸۲ کیلوبایت**
+
+[![آفلاین صددرصد](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy-fa)
+[![یک فایل HTML](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#run-fa)
+[![بدون داده‌برداری](https://img.shields.io/badge/telemetry-none-0b7d72)](#privacy-fa)
+[![بدون وابستگی](https://img.shields.io/badge/dependencies-0-2ea44f)](#how-fa)
+[![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features-fa)
+[![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
 
 </div>
 

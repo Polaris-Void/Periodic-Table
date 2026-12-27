@@ -8,13 +8,14 @@ English | [فارسی](README.FA.md)
 
 Periodic Table packs the complete periodic table into one ~282 KiB `index.html`: every element with its data in both languages, an animated Bohr model whose nucleus and shells you can inspect, a 0–6000 K temperature slider that recolours every symbol by its phase of matter, category and phase filters, a forgiving bilingual search, and a fully mirrored English ⇄ فارسی interface. There is no build step, no dependency, no account and no telemetry — the fonts and the data travel inside the file, so it runs forever from a double-click: on a desktop, on a phone, from a USB stick, in airplane mode.
 
-[![version](https://img.shields.io/badge/version-v2.1-2ea44f)](#how-it-works)
-[![offline](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy--permissions)
-[![one file](https://img.shields.io/badge/one%20file-%E2%89%88282%20KiB-0969da)](#run-it)
-[![elements](https://img.shields.io/badge/elements-118-8957e5)](#features)
-[![dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#how-it-works)
-[![i18n](https://img.shields.io/badge/i18n-en%20%C2%B7%20fa-d4a72c)](#features)
-[![license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
+**v2.1 · 118 elements · ≈282 KiB**
+
+[![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy--permissions)
+[![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#run-it)
+[![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#privacy--permissions)
+[![zero dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#how-it-works)
+[![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
+[![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
 </div>
 
