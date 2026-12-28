@@ -126,7 +126,7 @@
 <a name="usage-fa"></a>
 ## استفاده
 
-<table dir="rtl">
+<table width="100%" dir="rtl">
 <tr><th align="center">فارسی — راست‌چین</th><th align="center">English — LTR</th></tr>
 <tr>
 <td align="center"><img src="PREVIEW.FA.png" alt="جدول تناوبی به فارسی، کارت اطلاعات طلا باز است" width="100%"></td>

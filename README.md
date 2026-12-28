@@ -115,7 +115,7 @@ Take `index.html` straight from this repository (the *Code* button → *Download
 
 ## Usage
 
-<table>
+<table width="100%">
 <tr><th align="center">English — LTR</th><th align="center">فارسی — RTL</th></tr>
 <tr>
 <td align="center"><img src="PREVIEW.png" alt="Periodic Table in English, gold info card open" width="100%"></td>
