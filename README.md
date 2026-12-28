@@ -25,6 +25,13 @@ Periodic Table packs the complete periodic table into one ~282 KiB `index.html`:
 
 Mendeleev left gaps in his table for elements nobody had seen yet — and was right. This table leaves no gaps: hydrogen to oganesson, all 118 known elements, each one a door. Hover and it introduces itself; click and its atom starts turning in front of you.
 
+
+## Dark & light
+
+Both themes, side by side — your choice, remembered.
+
+<p align="center"><img src="PREVIEW-THEMES.png" alt="Dark and light themes" width="100%"></p>
+
 ## Why a periodic table in a single file?
 
 Most interactive tables are tenants of somebody else's infrastructure: a CDN for the framework, a font service, an analytics script, a server that may not exist in five years. Periodic Table takes the opposite bet — everything it will ever need was decided the moment you downloaded it.
