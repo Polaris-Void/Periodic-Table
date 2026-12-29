@@ -968,7 +968,7 @@ const phaseAt = (e,temp) => {
 };
 const degrees = (k,e) => k===null ? t("na") : ltr(`${+k.toFixed(2)} K  (${+(k-273.15).toFixed(1)} °C)`) + (e && (e.z>=99||e.z===85||e.z===87)?` <small>${t("pred")}</small>`:"");
 const unit = (v,u) => v===null ? t("na") : ltr(`${v} ${u}`);
-const densTxt = e => e.dens===null ? t("na") : ltr(`${e.dens} ${e.densGas?"g/L":"g/cm³"}`);
+const densTxt = e => e.dens===null ? t("na") : ltr(`${e.dens} ${e.densGas?"g/L":"g/cm³"}`) + (e.z>=104?` <small>${t("pred")}</small>`:"");
 
 /* ---------- config (settings) ---------- */
 const CFG_DEF = {names:true,masses:true,fx:true,bg:true};
@@ -1081,7 +1081,7 @@ function applyFilters(){
 }
 function applyTemp(){
   T=+tempEl.value;
-  $("#tempOut").textContent=`${T} K · ${Math.round(T-273.15)} °C`;
+  $("#tempOut").textContent=lang==="fa" ? `${fa(T)} K · ${fa(Math.round(T-273.15))} °C` : `${T} K · ${Math.round(T-273.15)} °C`;
   for(const e of E){
     const el=tiles[e.z-1], p=phaseAt(e,T);
     if(el.dataset.p!==p){ if(el.dataset.p) el.classList.remove("p-"+el.dataset.p); el.classList.add("p-"+p); el.dataset.p=p; }
@@ -1098,8 +1098,10 @@ function searchAll(query,limit){
     const maxD = s.length<6?1:2;
     for(const e of E){
       const x=INDEX[e.z-1];
-      const d=Math.min(osa(s,x.sq,maxD),osa(s,x.sqfa,maxD),osa(s,x.s,maxD));
-      if(d<=maxD) out.push({e,sc:75-6*d});
+      const dName=Math.min(osa(s,x.sq,maxD),osa(s,x.sqfa,maxD));
+      const d=Math.min(dName,osa(s,x.s,maxD));
+      /* name matches outrank symbol-only matches: gld -> Gold, not Gd */
+      if(d<=maxD) out.push({e,sc:75-6*d-(dName>d?3:0)});
     }
   }
   out.sort((a,b)=>b.sc-a.sc||a.e.z-b.e.z);
@@ -1133,7 +1135,7 @@ function closeSug(){
 }
 function moveAim(d){
   if(!sugOpen||!sugList.length) return;
-  aim=(aim+d+sugList.length)%sugList.length;
+  aim=aim<0 ? (d>0?0:sugList.length-1) : (aim+d+sugList.length)%sugList.length;
   const el=sug.children[aim]; if(!el||!el.classList.contains("sg")){aim=-1;return;}
   [...sug.children].forEach(c=>c.classList.remove("aim"));
   el.classList.add("aim");
@@ -1164,6 +1166,7 @@ q.addEventListener("keydown",ev=>{
       const key=(tiles[e.z-1].classList.contains("dim")?0:1)*1000+sc;
       if(key>bestKey){ best=e; bestKey=key; }
     }
+    if(!best){ const f=searchAll(q.value,1)[0]; if(f) best=f.e; }  /* fuzzy best match, e.g. gld -> Gold */
     if(best){ openModal(best.z); closeSug(); }
   }
 });
@@ -1223,6 +1226,7 @@ function setLang(l){
   $("#next").innerHTML=`<span class="lbl">${t("next")}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${l==="fa"?"M10 6l6 6-6 6":"M14 6l-6 6 6 6"}"/></svg>`;
   setTheme(document.documentElement.dataset.theme,false);
   if(shown) renderPreview(shown);
+  applyTemp();
   applyFilters();
   if(modal.open) renderModal();
   if(help.open) renderHelp();
@@ -1421,7 +1425,7 @@ function renderModal(){
     ${stat("mp",e.z===2?t("na"):sublimes&&e.z===6?degrees(e.mp)+` <small>(${t("sub")})</small>`:degrees(e.mp,e))}
     ${stat("bp",degrees(e.bp,e)+(sublimes?` <small>(${t("sub")})</small>`:""))}
     ${stat("dens",densTxt(e))}
-    ${stat("ion",unit(e.ion,"kJ/mol"))}${stat("aff",unit(e.aff,"kJ/mol"))}${stat("heat",unit(e.heat,"J/(mol·K)"))}
+    ${stat("ion",unit(e.ion,"kJ/mol")+(e.ion!==null&&e.z>=104?` <small>${t("pred")}</small>`:""))}${stat("aff",unit(e.aff,"kJ/mol"))}${stat("heat",unit(e.heat,"J/(mol·K)"))}
     ${stat("config",ltr(e.config)+(e.z>=104?` <small>${t("pred")}</small>`:""),true)}
     ${stat("shellList",ltr(e.shells.join(" · ")),true)}
     ${stat("nucleus",t("pn")(e.z,e.A-e.z),true)}
