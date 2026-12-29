@@ -8,7 +8,7 @@ English | [فارسی](README.FA.md)
 
 Periodic Table packs the complete periodic table into one ~282 KiB `index.html`: every element with its data in both languages, an animated Bohr model whose nucleus and shells you can inspect, a 0–6000 K temperature slider that recolours every symbol by its phase of matter, category and phase filters, a forgiving bilingual search, and a fully mirrored English ⇄ فارسی interface. There is no build step, no dependency, no account and no telemetry — the fonts and the data travel inside the file, so it runs forever from a double-click: on a desktop, on a phone, from a USB stick, in airplane mode.
 
-**v2.1 · 118 elements · ≈282 KiB**
+**V6 · 118 elements · ≈282 KiB**
 
 [![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy--permissions)
 [![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#run-it)
