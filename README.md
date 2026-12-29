@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="PREVIEW.png" alt="Periodic Table — the interactive table in English, with the gold (Au) info card open at its centre" width="100%">
+<img src="PREVIEW.png" alt="Periodic Table — the interactive table in English, all 118 elements in view" width="100%">
 
 English | [فارسی](README.FA.md)
 
@@ -17,7 +17,7 @@ Periodic Table packs the complete periodic table into one ~282 KiB `index.html`:
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
 [![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
-**▶ [Open online](https://polaris-void.github.io/Periodic-Table/)** · **⬇ [Download Periodic-Table.html (V6)](https://github.com/Polaris-Void/Periodic-Table/releases/download/V6/Periodic-Table.html)** · [Features](#features) · [Run it](#run-it) · [Usage](#usage)
+**▶ [Open online](https://polaris-void.github.io/Periodic-Table/#lang=en)** · **⬇ [Download Periodic-Table.html (V6)](https://github.com/Polaris-Void/Periodic-Table/releases/download/V6/Periodic-Table.html)** · [Features](#features) · [Run it](#run-it) · [Usage](#usage)
 
 </div>
 
@@ -118,8 +118,8 @@ Take `index.html` straight from this repository (the *Code* button → *Download
 <table width="100%">
 <tr><th align="center">English — LTR</th><th align="center">فارسی — RTL</th></tr>
 <tr>
-<td align="center"><img src="PREVIEW.png" alt="Periodic Table in English, gold info card open" width="100%"></td>
-<td align="center"><img src="PREVIEW.FA.png" alt="جدول تناوبی به فارسی، کارت اطلاعات طلا باز است" width="100%"></td>
+<td align="center"><img src="PREVIEW.png" alt="Periodic Table in English, the full table in view" width="100%"></td>
+<td align="center"><img src="PREVIEW.FA.png" alt="جدول تناوبی به فارسی، جدول کامل در نما" width="100%"></td>
 </tr>
 </table>
 
@@ -186,8 +186,10 @@ Periodic-Table/
 ├── index.html       ← the whole app (~282 KiB — data + fonts embedded, runs offline)
 ├── README.md        ← this file (English)
 ├── README.FA.md     ← its Persian twin
-├── PREVIEW.png      ← hero image — English interface
-├── PREVIEW.FA.png   ← hero image — Persian interface
+├── PREVIEW.png          ← hero image — English interface
+├── PREVIEW.FA.png       ← hero image — Persian interface
+├── PREVIEW-THEMES.png   ← dark & light themes side by side (English UI)
+├── PREVIEW-THEMES.FA.png ← dark & light themes side by side (Persian UI)
 ├── SECURITY.md      ← security policy & legal disclaimer
 └── LICENSE          ← Apache License 2.0
 ```

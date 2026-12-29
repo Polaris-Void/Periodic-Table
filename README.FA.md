@@ -1,6 +1,6 @@
 <div dir="rtl" align="center">
 
-<img src="PREVIEW.FA.png" alt="جدول تناوبی — جدول تعاملی در حالت فارسی؛ کارت اطلاعات طلا (Au) در مرکز باز است" width="100%">
+<img src="PREVIEW.FA.png" alt="جدول تناوبی — جدول تعاملی در حالت فارسی؛ هر ۱۱۸ عنصر در نما" width="100%">
 
 <div dir="ltr" align="center">
 
@@ -129,8 +129,8 @@
 <table width="100%" dir="rtl">
 <tr><th align="center">فارسی — راست‌چین</th><th align="center">English — LTR</th></tr>
 <tr>
-<td align="center"><img src="PREVIEW.FA.png" alt="جدول تناوبی به فارسی، کارت اطلاعات طلا باز است" width="100%"></td>
-<td align="center"><img src="PREVIEW.png" alt="Periodic Table in English, gold info card open" width="100%"></td>
+<td align="center"><img src="PREVIEW.FA.png" alt="جدول تناوبی به فارسی، جدول کامل در نما" width="100%"></td>
+<td align="center"><img src="PREVIEW.png" alt="Periodic Table in English, the full table in view" width="100%"></td>
 </tr>
 </table>
 
@@ -199,8 +199,10 @@ Periodic-Table/
 ├── index.html       ← کل اپ (~۲۸۲KB — داده و فونت تعبیه‌شده، آفلاین)
 ├── README.md        ← مستندات (انگلیسی)
 ├── README.FA.md     ← همین فایل، فارسی
-├── PREVIEW.png      ← تصویر اصلی — رابط انگلیسی
-├── PREVIEW.FA.png   ← تصویر اصلی — رابط فارسی
+├── PREVIEW.png          ← تصویر اصلی — رابط انگلیسی
+├── PREVIEW.FA.png       ← تصویر اصلی — رابط فارسی
+├── PREVIEW-THEMES.png   ← تم تیره و روشن کنار هم (رابط انگلیسی)
+├── PREVIEW-THEMES.FA.png ← تم تیره و روشن کنار هم (رابط فارسی)
 ├── SECURITY.md      ← سیاست امنیت و سلب مسئولیت حقوقی
 └── LICENSE          ← مجوز آپاچی نسخهٔ ۲
 ```
