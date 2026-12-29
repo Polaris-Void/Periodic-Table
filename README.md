@@ -17,7 +17,7 @@ Periodic Table packs the complete periodic table into one ~282 KiB `index.html`:
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
 [![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
-**▶ [Open online](https://polaris-void.github.io/Periodic-Table/)** · [Features](#features) · [Run it](#run-it) · [Usage](#usage)
+**▶ [Open online](https://polaris-void.github.io/Periodic-Table/)** · **⬇ [Download Periodic-Table.html (v5)](https://github.com/Polaris-Void/Periodic-Table/releases/download/v5/Periodic-Table.html)** · [Features](#features) · [Run it](#run-it) · [Usage](#usage)
 
 </div>
 
