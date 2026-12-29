@@ -6,7 +6,7 @@
 
 [English](README.md) | فارسی
 
-**▶ [مشاهدهٔ آنلاین](https://polaris-void.github.io/Periodic-Table/#lang=fa)** · **⬇ [دانلود Periodic-Table.html (v5)](https://github.com/Polaris-Void/Periodic-Table/releases/download/v5/Periodic-Table.html)** · [ویژگی‌ها](#features-fa) · [اجرا](#run-fa)
+**▶ [مشاهدهٔ آنلاین](https://polaris-void.github.io/Periodic-Table/#lang=fa)** · [ویژگی‌ها](#features-fa) · [اجرا](#run-fa)
 
 </div>
 
