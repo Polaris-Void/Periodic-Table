@@ -593,6 +593,15 @@ html.theming,html.theming *,html.theming *::before,html.theming *::after{
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .ak .fx::before{transform:scale(.6)}
 }
+
+/* universal: touch-sized language segment + chips on coarse pointers */
+@media (pointer:coarse){
+  [data-lang]{min-height:44px}
+  .chip{min-height:44px}
+  .mini{min-height:44px}
+  input[type=range]{min-height:40px}
+}
+
 </style>
 </head>
 <body>
