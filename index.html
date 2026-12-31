@@ -746,7 +746,7 @@ html.theming,html.theming *,html.theming *::before,html.theming *::after{
    uses fa|uses en|fact fa|fact en */
 const RAW = `
 H|Hydrogen|هیدروژن|1.008|nm|13.99|20.27|2.20|1766|0.0899|g|1312|72.8|28.8|سوخت موشک، تولید آمونیاک و پیل سوختی|Rocket fuel, ammonia synthesis and fuel cells|فراوان‌ترین عنصر جهان و سوخت اصلی ستارگان است.|The most abundant element in the universe and the main fuel of stars.
-He|Helium|هلیم|4.0026|ng|0|4.22||1868|0.1786|g|2372.3|||خنک‌سازی آهنرباهای MRI، بالن و جوشکاری|Cooling MRI magnets, balloons and welding|پیش از آنکه روی زمین پیدا شود، در طیف نور خورشید کشف شد.|It was detected in the Sun's spectrum before it was found on Earth.
+He|Helium|هلیم|4.0026|ng||4.22||1868|0.1786|g|2372.3|||خنک‌سازی آهنرباهای MRI، بالن و جوشکاری|Cooling MRI magnets, balloons and welding|پیش از آنکه روی زمین پیدا شود، در طیف نور خورشید کشف شد.|It was detected in the Sun's spectrum before it was found on Earth.
 Li|Lithium|لیتیم|6.94|ak|453.65|1615|0.98|1817|0.534||520.2|59.6|24.9|باتری‌های یون‌لیتیم، آلیاژهای سبک و داروهای روان‌پزشکی|Li-ion batteries, light alloys and psychiatric medicine|سبک‌ترین فلز است و روی روغن شناور می‌ماند.|The lightest metal; it even floats on oil.
 Be|Beryllium|بریلیم|9.0122|ae|1560|2742|1.57|1798|1.85||899.5||16.4|پنجرهٔ لوله‌های پرتو ایکس و سازه‌های فضایی|X-ray tube windows and aerospace structures|آینه‌های تلسکوپ فضایی جیمز وب از بریلیم ساخته شده‌اند.|The James Webb Space Telescope mirrors are made of beryllium.
 B|Boron|بور|10.81|md|2349|4200|2.04|1808|2.08||800.6|27|11.1|شیشهٔ مقاوم به حرارت، بوراکس و آهنرباهای نئودیمیمی|Heat-resistant glass, borax and neodymium magnets|نیترید بور مکعبی پس از الماس از سخت‌ترین مواد شناخته‌شده است.|Cubic boron nitride is among the hardest materials, second to diamond.
@@ -966,8 +966,8 @@ const fa = n => Number(n).toLocaleString("fa-IR",{useGrouping:false});
 const t = k => I18N[lang][k];
 const ltr = s => `<span class="ltr" dir="ltr">${s}</span>`;
 const phaseAt = (e,temp) => {
-  if(e.z>=100 || e.mp===null) return "unknown";
   if(e.bp!==null && temp>=e.bp) return "gas";
+  if(e.z>=100 || e.mp===null) return "unknown";
   return temp<e.mp ? "solid" : "liquid";
 };
 const degrees = (k,e) => k===null ? t("na") : ltr(`${+k.toFixed(2)} K  (${+(k-273.15).toFixed(1)} °C)`) + (e && (e.z>=99||e.z===85||e.z===87)?` <small>${t("pred")}</small>`:"");
